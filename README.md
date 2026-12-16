@@ -9,7 +9,7 @@ nothing here is edited by hand.
 - **Invented data.** Every name, address, phone number and e-mail address in it is made up. The phone numbers are in
   blocks ARCEP reserves for fiction, and the e-mail addresses are on example.com.
 - **Not the app.** Nothing typed into it is kept, and its pages make no request outside the demo's origin.
-- **This build:** `20261216T234123-317f58e9`, from canvas version `1797460805-4103`.
+- **This build:** `20261217T001522-14dba548`, from canvas version `1797462882-6d32`.
 - **Earlier builds:** `assets/` keeps their files, so a page opened before a publish can still load, then moves to
   the new build.
 - **Licences:** the fonts' (SIL Open Font License) and Preact's (MIT) are in `LICENSES/`: `Barlow-OFL.txt`, `Barlow-Semi-Condensed-OFL.txt`, `Inter-OFL.txt`, `preact-LICENSE.txt`.
